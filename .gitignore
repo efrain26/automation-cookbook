@@ -1,0 +1,23 @@
+# Secrets and local config: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+secrets.*
+*.secret
+
+# Social posts and drafts stay local (they live outside the repo, this is a safety net)
+posts/
+drafts/
+_local/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc

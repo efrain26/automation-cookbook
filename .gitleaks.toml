@@ -1,0 +1,16 @@
+title = "automation-cookbook"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "meta-access-token"
+description = "Meta (Facebook / Instagram / WhatsApp) access token"
+regex = '''\bEA[A-Za-z0-9]{30,}\b'''
+tags = ["meta", "token"]
+
+[[rules]]
+id = "meta-app-secret"
+description = "Meta app secret assigned in config"
+regex = '''(?i)app_?secret\s*[=:]\s*["']?[a-f0-9]{32}\b'''
+tags = ["meta", "secret"]
